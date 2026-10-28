@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Vaia · Concept</title>
+<meta name="description" content="Concept landing page for Vaia by Sevin Vincent. Not affiliated with Vaia.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<!-- Link previews (LinkedIn, Slack, iMessage). Once deployed, replace og:image with the full https:// URL; LinkedIn ignores relative paths. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vaia · Institutional-grade intelligence you can audit">
+<meta property="og:description" content="A concept for Vaia by Sevin Vincent. Every figure traced to its source, reviewed by people before it reaches your committee.">
+<meta property="og:image" content="assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<template id="mark"><svg viewBox="70 70 530 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vaia" fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round"><line x1="220" y1="92" x2="525" y2="92"/><line x1="168" y1="146" x2="474" y2="146"/><line x1="92" y1="200" x2="448" y2="200"/><line x1="143" y1="253" x2="525" y2="253"/><line x1="245" y1="307" x2="575" y2="307"/><line x1="271" y1="360" x2="525" y2="360"/><line x1="220" y1="414" x2="474" y2="414"/><line x1="245" y1="467" x2="423" y2="467"/><line x1="271" y1="521" x2="372" y2="521"/><line x1="322" y1="575" x2="372" y2="575"/></svg></template>
+<template id="doc"><svg viewBox="0 0 12 12"><path d="M3 1h4l2 2v8H3z"/></svg></template>
+
+<!-- 1. Navigation -->
+<header class="site">
+  <div class="concept"><b>Concept by Sevin Vincent for Vaia.</b> Not affiliated with Vaia. Figures and examples are illustrative.</div>
+  <div class="wrap nav">
+    <div class="nav-l">
+      <nav class="links" aria-label="Primary">
+        <a href="#verify">Platform</a><a href="#capabilities">Advisory</a><a href="#security">Security</a><a href="#research">Research</a><a href="#people">About</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="drawer"><i><b></b><b></b></i><span id="menuLabel">Menu</span></button>
+    </div>
+    <a class="lk" href="#top" aria-label="Vaia home"><i data-mark></i><span>VAIA</span></a>
+    <div class="nav-r">
+      <a class="verify-link" href="#verify">See how we verify</a>
+      <a class="btn cta-nav" href="https://vaia.si/contact" target="_blank" rel="noopener">Book a demo</a>
+    </div>
+  </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile">
+    <a class="d" href="#verify"><span>01</span>Platform</a><a class="d" href="#capabilities"><span>02</span>Advisory</a><a class="d" href="#security"><span>03</span>Security</a><a class="d" href="#research"><span>04</span>Research</a><a class="d" href="#people"><span>05</span>About</a>
+    <a class="btn" href="https://vaia.si/contact" target="_blank" rel="noopener">Book a demo</a>
+  </nav>
+</header>
+<a class="btn primary mcta" id="mcta" href="https://vaia.si/contact" target="_blank" rel="noopener">Book a demo</a>
+
+<main id="top">
+
+<!-- 2. Hero -->
+<section class="hero">
+  <div class="hero-media" id="heroMedia" aria-hidden="true">
+    <!-- Strata loop, generated with Higgsfield (Seedance 2.5) from assets/hero-poster.jpg. Canvas shows only if the video fails. -->
+    <video id="heroVideo" muted loop playsinline preload="auto" poster="assets/hero-poster.jpg">
+      <source src="assets/hero.mp4" type="video/mp4">
+    </video>
+    <canvas id="heroCanvas"></canvas>
+  </div>
+  <span class="scroll-cue"></span>
+  <div class="wrap hero-meta"><span>Abstract motion generated with Higgsfield. Placeholder for brand film.</span><button class="vid-toggle" id="vidToggle" type="button" aria-pressed="false"><svg viewBox="0 0 10 10" id="vidIcon"><rect x="1" y="1" width="3" height="8"/><rect x="6" y="1" width="3" height="8"/></svg><span id="vidLabel">Pause motion</span></button></div>
+  <div class="wrap hero-grid">
+    <div class="body solo">
+      <span class="label">Investment and sustainability intelligence</span>
+      <h1>Institutional-grade intelligence you can <em>audit.</em></h1>
+      <p class="sub">Every figure traced to its source. Your data in its own environment. Reviewed by people before it reaches your committee.</p>
+      <div class="btns"><a class="btn primary lg" href="https://vaia.si/contact" target="_blank" rel="noopener">Book a demo</a><a class="btn secondary lg" href="#verify">See how we verify</a></div>
+      <ol class="tenets"><li><i>i.</i>Traced to source</li><li><i>ii.</i>Your own environment</li><li><i>iii.</i>Reviewed by people</li></ol>
+    </div>
+    <div class="hero-card">
+      <div class="cite" aria-label="Example IC memo with cited figures">
+        <div class="top"><b>IC memo · Project Meridian</b><span class="badge b-ok">Sources verified</span></div>
+        <div class="r"><span>Revenue, FY26</span><span class="v">₹ 482.6 Cr</span><span class="src" data-doc>Audited FS · p.14</span></div>
+        <div class="r"><span>EBITDA margin</span><span class="v">18.4%</span><span class="src" data-doc>Mgmt accounts · Q2</span></div>
+        <div class="r"><span>Scope 1 + 2</span><span class="v">3,920 tCO₂e</span><span class="src" data-doc>BRSR · Sec. C</span></div>
+        <div class="foot"><span class="av">VR</span><span>Reviewed by <b style="color:var(--text)">Senior Analyst, Vaia Research</b> · <span style="font-family:var(--mono)">14</span>-step audit trail</span></div>
+      </div>
+      <p class="cap-note">Illustrative IC memo. Every figure carries its source and its reviewer.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Proof: clients and partners (board lives in section 11) -->
+<section class="proof" aria-label="Clients and partners">
+  <div class="wrap"><span class="k">Trusted by</span></div>
+  <div class="marquee">
+    <div class="track">
+      <ul><li><img class="opt" src="assets/logos/idbi-bank.svg" alt="IDBI Bank"><span class="wordmark">IDBI Bank</span></li><li><img class="opt" src="assets/logos/prosus.png" alt="Prosus"><span class="wordmark">Prosus</span></li><li><img class="opt" src="assets/logos/capillary.png" alt="Capillary"><span class="wordmark">Capillary</span></li><li><img class="opt" src="assets/logos/insurancedekho.png" alt="InsuranceDekho"><span class="wordmark">InsuranceDekho</span></li><li><img class="opt" src="assets/logos/iron-pillar.png" alt="Iron Pillar"><span class="wordmark">Iron Pillar</span></li></ul>
+      <ul aria-hidden="true"><li><img class="opt" src="assets/logos/idbi-bank.svg" alt="IDBI Bank"><span class="wordmark">IDBI Bank</span></li><li><img class="opt" src="assets/logos/prosus.png" alt="Prosus"><span class="wordmark">Prosus</span></li><li><img class="opt" src="assets/logos/capillary.png" alt="Capillary"><span class="wordmark">Capillary</span></li><li><img class="opt" src="assets/logos/insurancedekho.png" alt="InsuranceDekho"><span class="wordmark">InsuranceDekho</span></li><li><img class="opt" src="assets/logos/iron-pillar.png" alt="Iron Pillar"><span class="wordmark">Iron Pillar</span></li></ul>
+    </div>
+  </div>
+  <div class="wrap backers">
+    <div>
+      <span class="k">Partners</span>
+      <div class="partners">
+        <div class="partner"><div class="logo"><img class="opt" src="assets/logos/aws-marketplace.svg" alt="AWS Marketplace"><span class="wordmark">AWS Marketplace</span></div><div><b>Listed on AWS Marketplace</b><span class="t">Procure Vaia through your AWS account</span></div></div>
+        <div class="partner"><div class="logo"><img class="opt" src="assets/logos/google-cloud.png" alt="Google Cloud"><span class="wordmark">Google Cloud</span></div><div><b>Google Cloud Partner</b><span class="t">Cloud infrastructure and AI services</span></div></div>
+        <div class="partner"><div class="logo"><img class="opt" src="assets/logos/nvidia-inception.svg" alt="NVIDIA Inception"><span class="wordmark">NVIDIA Inception</span></div><div><b>NVIDIA Inception member</b><span class="t">Programme for AI-first companies</span></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap"><p class="backers-note">Client logos as shown on vaia.si. Google Cloud and NVIDIA Inception not yet confirmed by Vaia.</p></div>
+</section>
+
+<!-- 4. Problem -->
+<section class="problem">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="label">The problem</span><h2>The cost of <em>imprecision</em> compounds.</h2></div>
+      <p>Capital decisions now rest on documents, data rooms, spreadsheets and systems that don't talk to each other. AI can read all of it in minutes, but an answer you can't trace is a liability in front of an investment committee, a regulator or a client.</p>
+    </div>
+    <figure class="img-slot band"><img src="assets/problem.jpg" alt=""><a class="credit" href="https://unsplash.com/@prolabprints" target="_blank" rel="noopener">Photo · ron dyar / Unsplash</a><figcaption class="ph-in"><b>[Image: assets/problem.jpg · 2400×1030]</b><span>Search Unsplash: <i>"stack of documents" · "paper archive" · "annual report pages"</i></span></figcaption></figure>
+    <div class="grid3">
+      <div class="card"><h3>Fragmented data.</h3><p>Critical figures live across PDFs, CRMs, custodians and inboxes.</p></div>
+      <div class="card"><h3>Unverifiable output.</h3><p>Most AI tools give answers without showing where they came from.</p></div>
+      <div class="card"><h3>Rising scrutiny.</h3><p>Committees, auditors and regulators expect every number to be defensible.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5–6. How it works + verification in action -->
+<section class="verify" id="verify">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="label">See how we verify</span><h2>Click any number. <em>See where it came from.</em></h2></div>
+      <p>Try it: select a highlighted figure in the memo below to open its source.</p>
+    </div>
+
+    <ol class="steps" aria-label="How it works">
+      <li class="step"><span class="n">01</span><h3>Connect</h3><p>Vaia links your data rooms, documents and systems inside a dedicated environment.</p></li>
+      <li class="step"><span class="n">02</span><h3>Analyse</h3><p>Domain-trained models build memos, models and disclosures from your data.</p></li>
+      <li class="step"><span class="n">03</span><h3>Verify</h3><p>Every figure is linked to its source, and a named analyst reviews the output.</p></li>
+      <li class="step"><span class="n">04</span><h3>Deliver</h3><p>Committee-ready materials, with a full audit trail behind every line.</p></li>
+    </ol>
+
+
+    <div class="screen" aria-label="Annotated product screen (illustrative)">
+      <div class="bar"><span class="lk"><i data-mark></i><span>VAIA</span></span><span class="crumb">Project Meridian / IC memo / Draft 3</span><span class="badge b-ok">Verified</span></div>
+      <div class="cols">
+        <div class="memo" style="position:relative">
+          <span class="label">Investment committee memo</span>
+          <h4>Project Meridian: recommendation</h4>
+          <p>Revenue for FY26 reached <span class="fig on" data-k="0" tabindex="0" role="button">₹ 482.6 Cr</span>, with EBITDA margin of <span class="fig" data-k="1" tabindex="0" role="button">18.4%</span> on management accounts to Q2.</p>
+          <p>Reported Scope 1 and 2 emissions of <span class="fig" data-k="2" tabindex="0" role="button">3,920 tCO₂e</span> sit within the fund's transition threshold, so ESG risk does not change the recommendation.</p>
+          <div class="rev" style="position:relative"><span class="pin" style="left:-34px;top:12px">2</span><span class="av">VR</span><span>Reviewed by <b>Senior Analyst, Vaia Research</b> · <span style="font-family:var(--mono)">12 Oct 2026</span></span></div>
+          <span class="pin" style="right:-11px;top:118px">1</span>
+        </div>
+        <div class="side" style="position:relative">
+          <div>
+            <div class="k">Source</div>
+            <div class="doc" id="srcdoc">
+              <div class="meta"><span id="srcname">Audited FS · FY26.pdf</span><span id="srcpage">p.14</span></div>
+              <div class="ln" style="width:80%"></div><div class="ln" style="width:92%"></div>
+              <mark id="srcline">Revenue from operations ........ 482.6</mark>
+              <div class="ln" style="width:70%"></div><div class="ln" style="width:85%"></div>
+            </div>
+          </div>
+          <div style="position:relative">
+            <span class="pin" style="left:-36px;top:-4px">3</span>
+            <div class="k">Audit trail</div>
+            <ol class="trail">
+              <li><span>09:12</span>Data room synced · <span style="display:inline">1,284</span> files</li>
+              <li><span>09:40</span>Figures extracted and linked</li>
+              <li><span>10:05</span>Cross-checked against Q2 accounts</li>
+              <li><span>11:30</span>Signed off by Senior Analyst</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="callouts">
+      <div class="callout"><span class="n">01 · Source chip</span><h3>Every figure links back.</h3><p>Opens the exact page in the original document.</p></div>
+      <div class="callout"><span class="n">02 · Reviewer stamp</span><h3>A person signs off.</h3><p>Every report is checked by a named analyst before delivery.</p></div>
+      <div class="callout"><span class="n">03 · Audit trail</span><h3>Nothing happens off the record.</h3><p>Each step, from data to decision, is recorded and reviewable.</p></div>
+    </div>
+    <p class="tag">Engineering-first systems designed for real-world use, not demos.</p>
+  </div>
+</section>
+
+<!-- 7. Two capabilities -->
+<section id="capabilities">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="label">What Vaia does</span><h2>Investment and sustainability, in <em>one view.</em></h2></div>
+    </div>
+    <div class="caps">
+      <article class="cap">
+        <div class="txt">
+          <span class="label">01</span>
+          <h3>Investment intelligence</h3>
+          <p>Due diligence, IC memos, financial models and portfolio monitoring for family offices, wealth firms and funds, grounded in your data.</p>
+          <div class="chips"><span class="chip">Due Diligence</span><span class="chip">Family Office</span><span class="chip">Wealth Advisory</span></div>
+        </div>
+        <div class="mini">
+          <div class="cap-k"><span>Portfolio · Family office</span><span class="badge b-ok">42 / 42 sourced</span></div>
+          <div class="tbl"><table class="data">
+            <thead><tr><th>Holding</th><th class="n">Value</th><th>Source</th></tr></thead>
+            <tbody>
+              <tr><td>PE &amp; VC funds</td><td class="n">₹ 412.0 Cr</td><td><span class="src">LP report</span></td></tr>
+              <tr><td>Listed equity</td><td class="n">₹ 286.5 Cr</td><td><span class="src">Custodian</span></td></tr>
+              <tr><td>Real estate</td><td class="n">₹ 190.8 Cr</td><td><span class="src">Valuation</span></td></tr>
+            </tbody>
+          </table></div>
+        </div>
+      </article>
+      <article class="cap">
+        <div class="txt">
+          <span class="label">02</span>
+          <h3>Sustainability intelligence</h3>
+          <p>Scope 1 to 3 carbon accounting and disclosures mapped to BRSR, GRI, TCFD, ISSB and CSRD, with an audit trail regulators can follow.</p>
+          <div class="chips"><span class="chip">ESG Reporting</span><span class="chip">Real Estate</span><span class="chip">Cloud Emissions</span></div>
+        </div>
+        <div class="mini">
+          <div class="cap-k"><span>Emissions · FY26 · Holding company</span><span class="badge b-rev">1 in review</span></div>
+          <div class="bars">
+            <div class="row"><span>Scope 1</span><b style="width:28%;background:var(--signet-700)"></b><span class="v">1,140 t</span></div>
+            <div class="row"><span>Scope 2</span><b style="width:46%;background:var(--gilt-500)"></b><span class="v">2,780 t</span></div>
+            <div class="row"><span>Scope 3</span><b style="width:92%;background:#4E8C83"></b><span class="v">18,450 t</span></div>
+            <div class="row" style="padding-top:4px"><span>Mapped</span><span style="font-size:11px">BRSR · GRI · TCFD · ISSB · CSRD</span><span></span></div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="join">Most firms run these in separate tools. Vaia connects them, so ESG risk sits inside the investment decision.</p>
+  </div>
+</section>
+
+<!-- 8. OlafAI -->
+<section class="olaf">
+  <div class="wrap body">
+    <div>
+      <span class="label">OlafAI</span>
+      <h2>Your firm's knowledge, <em>wherever decisions happen.</em></h2>
+      <p class="lead">Olaf is Vaia's agent. Ask a question on the web, by email or through your messaging apps, and get a sourced answer drawn from your own systems.</p>
+      <ul class="channels-list"><li><i>i.</i>Web</li><li><i>ii.</i>Email</li><li><i>iii.</i>Messaging apps</li></ul>
+    </div>
+    <article class="letter" aria-label="Example Olaf correspondence (illustrative)">
+      <dl class="hdr">
+        <div><dt>From</dt><dd>Managing Partner, family office</dd></div>
+        <div><dt>To</dt><dd>Olaf</dd></div>
+        <div><dt>Subject</dt><dd>Exposure to renewable energy</dd></div>
+        <div><dt>Sent</dt><dd class="m">14 Oct · 08:14</dd></div>
+      </dl>
+      <p class="q">What's our total exposure to renewable energy across all entities?</p>
+      <div class="reply">
+        <span class="by">Olaf replied · <span class="m">08:15</span></span>
+        <p>Across <span class="m">4</span> entities, exposure to renewable energy is <span class="m">₹ 186.2 Cr</span><sup>1</sup>, or <span class="m">19.3%</span> of the portfolio<sup>2</sup>.</p>
+        <ol class="notes"><li><span class="src" data-doc>Custodian · 30 Sep</span></li><li><span class="src" data-doc>LP report · Q2</span></li></ol>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- 9. Who it's for -->
+<section class="who">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="label">Who we work with</span><h2>Built for decisions where <em>discretion</em> matters.</h2></div>
+    </div>
+    <figure class="img-slot band" style="--ar:24/9"><img src="assets/architecture.jpg" alt=""><a class="credit" href="https://unsplash.com/@xanderart" target="_blank" rel="noopener">Photo · Alessandro Matonti / Unsplash</a><figcaption class="ph-in"><b>[Image: assets/architecture.jpg · 2400×900]</b><span>Search Unsplash: <i>"minimal architecture shadow" · "concrete building detail" · "stone facade light"</i></span></figcaption></figure>
+    <div class="grid4">
+      <div class="card"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg><h3>Family offices</h3><p>A complete view of wealth across entities, with IC memos grounded in your data.</p></div>
+      <div class="card"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg><h3>Wealth firms</h3><p>Portfolio intelligence and advice your relationship managers can stand behind.</p></div>
+      <div class="card"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9M10 21V9M14 21V9M19 21V9M2 9l10-6 10 6"/></svg><h3>Funds and institutions</h3><p>Diligence and monitoring at the speed of the deal, without losing the trail.</p></div>
+      <div class="card"><svg viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></svg><h3>Enterprises</h3><p>Disclosure-ready sustainability reporting across every framework you answer to.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. Security -->
+<section class="sec" id="security">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="label">Security</span><h2>Your data stays <em>yours.</em></h2></div>
+    </div>
+    <figure class="img-slot band" style="--ar:24/7"><img src="assets/security.jpg" alt=""><a class="credit" href="https://unsplash.com/@sentimaprinco" target="_blank" rel="noopener">Photo · Alena Lavrova / Unsplash</a><figcaption class="ph-in"><b>[Image: assets/security.jpg · 2400×700]</b><span>Search Unsplash: <i>"dark marble texture" · "brass detail close up" · "bank vault"</i></span></figcaption></figure>
+    <div class="list">
+      <div class="item"><span class="n">01</span><div><h3>Single-tenant.</h3><p>Each client runs in a dedicated environment. No shared databases.</p></div></div>
+      <div class="item"><span class="n">02</span><div><h3>Never used for training.</h3><p>Your data never trains or fine-tunes any model.</p></div></div>
+      <div class="item"><span class="n">03</span><div><h3>Encrypted.</h3><p>In transit and at rest, using industry-standard protocols.</p></div></div>
+      <div class="item"><span class="n">04</span><div><h3>Auditable.</h3><p>Every action in the workflow is logged and reviewable.</p></div></div>
+    </div>
+    <div class="evidence">
+      <span class="k">Evidence</span>
+      <a href="https://vaia.si/security" target="_blank" rel="noopener">SOC 2 Type II</a>
+      <a href="https://vaia.si/privacy-policy" target="_blank" rel="noopener">Privacy policy</a>
+      <a href="https://vaia.si/security" target="_blank" rel="noopener">Built on AWS</a>
+    </div>
+  </div>
+</section>
+
+<!-- 11. People and research -->
+<section class="people" id="people">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="label">The people behind Vaia</span><h2>Experience you can <em>check.</em></h2></div>
+    </div>
+    <div class="body">
+      <figure class="person founder-portrait"><div class="frame"><span class="ini">SC</span><img class="opt" src="assets/founder.png" alt="Shruthi Cauvery"></div></figure>
+      <div>
+        <div class="founder">
+          <h3>Shruthi Cauvery</h3>
+          <span class="role">Founder and Managing Partner</span>
+          <p class="bio">An environmental engineer who went on to trade energy commodities across Southeast Asia, Shruthi has worked where <em>markets, physical assets and climate</em> meet. She holds an MBA from Wharton and an MPA from Harvard Kennedy School.</p>
+          <dl class="creds">
+            <div><dt>Markets</dt><dd>Energy-commodities trader<span>Southeast Asia</span></dd></div>
+            <div><dt>Wharton</dt><dd>MBA<span>Forté Fellow</span></dd></div>
+            <div><dt>Harvard Kennedy School</dt><dd>MPA<span>John F. Kennedy Fellow</span></dd></div>
+            <div><dt>Training</dt><dd>Environmental engineer</dd></div>
+          </dl>
+        </div>
+        <div class="board">
+          <span class="k">Board</span>
+          <div class="grid3">
+            <figure class="person"><div class="frame"><span class="ini">KP</span><img class="opt" src="assets/board/kp-balaraj.png" alt="KP Balaraj"></div><figcaption><b>KP Balaraj</b><span>Founder, KPB Family Trust</span></figcaption></figure>
+            <figure class="person"><div class="frame"><span class="ini">MK</span><img class="opt" src="assets/board/mohan-kumar.png" alt="Mohan Kumar"></div><figcaption><b>Mohan Kumar</b><span>Founder and Managing Partner, Avataar Venture Partners</span></figcaption></figure>
+            <figure class="person"><div class="frame"><span class="ini">RK</span><img class="opt" src="assets/board/raja-kumar.png" alt="Raja Kumar"></div><figcaption><b>Raja Kumar</b><span>Founder and Managing Partner, Ascent Capital</span></figcaption></figure>
+          </div>
+          <p class="portraits-credit">Portraits: vaia.si/about</p>
+        </div>
+        </div>
+      </div>
+    </div>
+    <article class="paper" id="research">
+      <div class="date"><b>23.07</b>July 2026</div>
+      <div><span class="label">Research</span><h3>Beyond Benchmark Accuracy: A Production-Oriented Evaluation Framework for Trustworthy Enterprise Financial AI</h3></div>
+      <a class="btn secondary" href="https://vaia.si/research/beyond-benchmark-accuracy" target="_blank" rel="noopener">Read the paper</a>
+    </article>
+  </div>
+</section>
+
+<!-- 12. CTA -->
+<section class="cta" id="demo">
+  <figure class="img-slot"><img src="assets/cta.jpg" alt=""><a class="credit" href="https://unsplash.com/@kellysikkema" target="_blank" rel="noopener">Photo · Kelly Sikkema / Unsplash</a><figcaption class="ph-in"><b>[Image: assets/cta.jpg · 2400×1200]</b><span>Search Unsplash: <i>"empty boardroom dark" · "fountain pen signing" · "leather desk"</i></span></figcaption></figure>
+  <div class="wrap">
+    <h2>See a memo your committee can <em>trace.</em></h2>
+    <p>Bring a real deal or a real disclosure. We'll show you every source behind the answer.</p>
+    <div class="btns"><a class="btn primary lg" href="https://vaia.si/contact" target="_blank" rel="noopener">Book a demo</a><a class="btn secondary lg" href="https://vaia.si/contact" target="_blank" rel="noopener">Talk to us</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="colophon">
+      <div class="c-brand">
+        <a class="lk" href="#top" aria-label="Vaia home"><i data-mark></i><span>VAIA</span></a>
+        <p>Institutional-grade intelligence you can <em>audit.</em></p>
+        <a class="btn cta-foot" href="https://vaia.si/contact" target="_blank" rel="noopener">Book a demo</a>
+      </div>
+      <nav aria-label="Footer: sections"><span class="k">Navigate</span><a href="#verify">Platform</a><a href="#capabilities">Advisory</a><a href="#security">Security</a><a href="#research">Research</a><a href="#people">About</a></nav>
+      <div><span class="k">Company</span><span>Vaia Investment Advisory LLP</span><span>WeWork Pavilion, 62/63 Church Street</span><span>Bengaluru 560001</span></div>
+      <nav aria-label="Footer: legal"><span class="k">Legal</span><a href="https://vaia.si/privacy-policy" target="_blank" rel="noopener">Privacy</a><a href="https://vaia.si/terms-and-conditions" target="_blank" rel="noopener">Terms</a><a href="#security">Security</a><a href="https://in.linkedin.com/company/vaiaadvisory" target="_blank" rel="noopener">LinkedIn</a></nav>
+    </div>
+    <div class="fine">
+      <p class="concept-note">Concept by Sevin Vincent. Not affiliated with Vaia. All figures and visuals are illustrative placeholders.</p>
+      <p>Set in Cormorant Garamond, IBM Plex Sans and IBM Plex Mono.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
